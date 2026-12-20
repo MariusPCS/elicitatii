@@ -1733,5 +1733,538 @@
   45.7681865,
   21.3016829,
   "municipality"
+ ],
+ "v2|8|{\"q\": \"prejmer, brasov\"}": [
+  45.7172243,
+  25.773293,
+  "municipality"
+ ],
+ "v2|12|{\"q\": \"uat cojocna, cluj\"}": null,
+ "v2|12|{\"q\": \"cojocna, cluj\"}": [
+  46.7507433,
+  23.8317763,
+  "municipality"
+ ],
+ "v2|28|{\"city\": \"draganesti olt\", \"country\": \"romania\", \"county\": \"olt\", \"street\": \"1 strada fantanele\"}": null,
+ "v2|28|{\"city\": \"draganesti olt\", \"country\": \"romania\", \"county\": \"olt\", \"street\": \"strada fantanele\"}": null,
+ "v2|13|{\"q\": \"oltina, constanta\"}": [
+  44.1458717,
+  27.6626809,
+  "municipality"
+ ],
+ "v2|40|{\"q\": \"casa presei libere, bucuresti\"}": [
+  44.4814273,
+  26.0706645,
+  "tourism"
+ ],
+ "v2|52|{\"q\": \"chiriacu, giurgiu\"}": [
+  44.0503633,
+  25.7772567,
+  "village"
+ ],
+ "v2|26|{\"city\": \"tarnaveni\", \"country\": \"romania\", \"county\": \"mures\", \"street\": \"24 strada bradului\"}": [
+  46.3340534,
+  24.2965669,
+  "place"
+ ],
+ "v2|18|{\"q\": \"calugareni, gorj\"}": [
+  45.0508503,
+  22.8208479,
+  "village"
+ ],
+ "v2|2|{\"q\": \"gradiste, arad\"}": [
+  46.1956548,
+  21.3355053,
+  "suburb"
+ ],
+ "v2|2|{\"q\": \"tipari, arad\"}": null,
+ "v2|2|{\"q\": \"sintea mare, arad\"}": [
+  46.5198044,
+  21.6053178,
+  "municipality"
+ ],
+ "v2|26|{\"q\": \"langa petrilaca, mures\"}": null,
+ "v2|26|{\"q\": \"pe dn. spre petelea, mures\"}": null,
+ "v2|26|{\"q\": \"la dreapta pe langa restaurantul belvedere pe drum pietruit, mures\"}": null,
+ "v2|26|{\"q\": \"petelea, mures\"}": [
+  46.7302457,
+  24.7069611,
+  "municipality"
+ ],
+ "v2|18|{\"q\": \"gol alpin-buza oslii-fata oslii?judetul gorj, gorj\"}": null,
+ "v2|18|{\"q\": \"pades, gorj\"}": [
+  45.1298349,
+  22.7530756,
+  "municipality"
+ ],
+ "v2|52|{\"q\": \"rasuceni, giurgiu\"}": [
+  44.0891366,
+  25.6711073,
+  "municipality"
+ ],
+ "v2|38|{\"city\": \"prundeni\", \"country\": \"romania\", \"county\": \"valcea\", \"street\": \"98 strada invatator ilie ghe.mirescu\"}": null,
+ "v2|38|{\"city\": \"prundeni\", \"country\": \"romania\", \"county\": \"valcea\", \"street\": \"strada invatator ilie ghe.mirescu\"}": null,
+ "v2|38|{\"q\": \"prundeni, valcea\"}": [
+  44.7371988,
+  24.2502222,
+  "municipality"
+ ],
+ "v2|28|{\"city\": \"potcoava\", \"country\": \"romania\", \"county\": \"olt\", \"street\": \"49 strada targului\"}": [
+  44.4801877,
+  24.6182585,
+  "residential"
+ ],
+ "v2|15|{\"q\": \"nucet, dambovita\"}": [
+  44.7807334,
+  25.5465359,
+  "municipality"
+ ],
+ "v2|52|{\"city\": \"prundu\", \"country\": \"romania\", \"county\": \"giurgiu\", \"street\": \"71 strada linia mica\"}": [
+  44.0912964,
+  26.2323242,
+  "residential"
+ ],
+ "v2|26|{\"q\": \"linga petrilaca, mures\"}": null,
+ "v2|26|{\"q\": \"de la beica pe drum pietruit de cimp spre petrilaca dupa deal, mures\"}": null,
+ "v2|18|{\"city\": \"judetul gorj\", \"country\": \"romania\", \"county\": \"gorj\", \"street\": \"71 calea bucuresti\"}": null,
+ "v2|18|{\"city\": \"judetul gorj\", \"country\": \"romania\", \"county\": \"gorj\", \"street\": \"calea bucuresti\"}": null,
+ "v2|18|{\"q\": \"judetul gorj, gorj\"}": [
+  45.0396892,
+  23.2792595,
+  "office"
+ ],
+ "v2|40|{\"city\": \"sector 5\", \"country\": \"romania\", \"street\": \"48 strada consecventei\"}": null,
+ "v2|40|{\"city\": \"sector 5\", \"country\": \"romania\", \"street\": \"strada consecventei\"}": null,
+ "v2|40|{\"q\": \"sector 5, bucuresti\"}": [
+  44.4050544,
+  26.0716509,
+  "district"
+ ],
+ "v2|38|{\"city\": \"ramnicu valcea\", \"country\": \"romania\", \"county\": \"valcea\", \"street\": \"135 calea lui traian\"}": [
+  45.1018861,
+  24.3634008,
+  "primary"
+ ],
+ "v2|38|{\"q\": \"valea balceasca, valcea\"}": [
+  44.987205,
+  24.434306,
+  "village"
+ ],
+ "v2|19|{\"q\": \"extravilan toplita, harghita\"}": null,
+ "v2|19|{\"q\": \"paraul ciungituri, harghita\"}": null,
+ "v2|19|{\"q\": \"toplita, harghita\"}": [
+  46.9798964,
+  25.4040681,
+  "city"
+ ],
+ "v2|39|{\"q\": \"odobesti, vrancea\"}": [
+  45.7596317,
+  27.0650914,
+  "town"
+ ],
+ "v2|28|{\"city\": \"slatioara\", \"country\": \"romania\", \"county\": \"olt\", \"street\": \"172 strada unirii\"}": [
+  44.3977342,
+  24.3256286,
+  "secondary"
+ ],
+ "v2|12|{\"city\": \"uat cluj-napoca\", \"country\": \"romania\", \"county\": \"cluj\", \"street\": \"18 strada alexandru sahia\"}": null,
+ "v2|12|{\"city\": \"uat cluj-napoca\", \"country\": \"romania\", \"county\": \"cluj\", \"street\": \"strada alexandru sahia\"}": null,
+ "v2|12|{\"q\": \"uat cluj-napoca, cluj\"}": null,
+ "v2|30|{\"q\": \"halmeu, satu mare\"}": [
+  47.9724319,
+  23.0595,
+  "city"
+ ],
+ "v2|20|{\"q\": \"localitate sacamas, hunedoara\"}": null,
+ "v2|20|{\"q\": \"sacamas, hunedoara\"}": [
+  45.9224552,
+  22.6721262,
+  "village"
+ ],
+ "v2|13|{\"q\": \"poarta alba, constanta\"}": [
+  44.2265512,
+  28.3911938,
+  "municipality"
+ ],
+ "v2|10|{\"q\": \"saranga, buzau\"}": [
+  45.0959712,
+  26.6111294,
+  "village"
+ ],
+ "v2|24|{\"city\": \"baia mare\", \"country\": \"romania\", \"county\": \"maramures\", \"street\": \"8 strada transilvaniei\"}": [
+  47.6505907,
+  23.5663752,
+  "building"
+ ],
+ "v2|18|{\"city\": \"rovinari\", \"country\": \"romania\", \"county\": \"gorj\", \"street\": \"1989 strada 22decembrie\"}": null,
+ "v2|18|{\"city\": \"rovinari\", \"country\": \"romania\", \"county\": \"gorj\", \"street\": \"strada 22decembrie\"}": null,
+ "v2|18|{\"q\": \"rovinari, gorj\"}": [
+  44.8978747,
+  23.163126,
+  "town"
+ ],
+ "v2|26|{\"q\": \"suseni, mures\"}": [
+  46.8129441,
+  24.7312586,
+  "municipality"
+ ],
+ "v2|3|{\"city\": \"campulung\", \"country\": \"romania\", \"county\": \"arges\", \"street\": \"8 strada pictor grigorescu\"}": [
+  45.2681295,
+  25.0508741,
+  "residential"
+ ],
+ "v2|31|{\"q\": \"zalau. bld. mihai viteazul, salaj\"}": null,
+ "v2|31|{\"q\": \"zalau, salaj\"}": [
+  47.1819416,
+  23.0562143,
+  "city"
+ ],
+ "v2|34|{\"city\": \"vitanesti\", \"country\": \"romania\", \"county\": \"teleorman\", \"street\": \"5 strada principala\"}": [
+  44.0195976,
+  25.4142372,
+  "place"
+ ],
+ "v2|20|{\"city\": \"cristur\", \"country\": \"romania\", \"county\": \"hunedoara\", \"street\": \"15 soseaua hunedoarei\"}": [
+  45.8209665,
+  22.9397737,
+  "primary"
+ ],
+ "v2|28|{\"q\": \"corabia, olt\"}": [
+  43.7747612,
+  24.5015439,
+  "town"
+ ],
+ "v2|2|{\"city\": \"arad\", \"country\": \"romania\", \"county\": \"arad\", \"street\": \"12 strada inginerilor\"}": [
+  46.1795453,
+  21.2840503,
+  "unclassified"
+ ],
+ "v2|18|{\"q\": \"miculesti, gorj\"}": [
+  44.8228278,
+  23.0453034,
+  "village"
+ ],
+ "v2|19|{\"city\": \"balan\", \"country\": \"romania\", \"county\": \"harghita\", \"street\": \"62 strada 1 decembrie\"}": [
+  46.6596217,
+  25.8031078,
+  "secondary"
+ ],
+ "v2|16|{\"city\": \"mihaita\", \"country\": \"romania\", \"county\": \"dolj\", \"street\": \"99 strada mitita poaca\"}": null,
+ "v2|16|{\"city\": \"mihaita\", \"country\": \"romania\", \"county\": \"dolj\", \"street\": \"strada mitita poaca\"}": null,
+ "v2|16|{\"q\": \"mihaita, dolj\"}": [
+  44.3924062,
+  23.6652339,
+  "village"
+ ],
+ "v2|3|{\"q\": \"golesti, arges\"}": [
+  44.8404341,
+  24.9600347,
+  "village"
+ ],
+ "v2|39|{\"city\": \"gologanu\", \"country\": \"romania\", \"county\": \"vrancea\", \"street\": \"3-4 strada salcamilor\"}": [
+  45.6053958,
+  27.2725001,
+  "residential"
+ ],
+ "v2|18|{\"q\": \"balteni, gorj\"}": [
+  44.874012,
+  23.2870729,
+  "municipality"
+ ],
+ "v2|33|{\"q\": \"brosteni-str. alecu bals, suceava\"}": null,
+ "v2|15|{\"q\": \"ulmi, dambovita\"}": [
+  44.8960858,
+  25.5017515,
+  "municipality"
+ ],
+ "v2|13|{\"q\": \"uat valu lui traian, constanta\"}": null,
+ "v2|13|{\"q\": \"valu lui traian, constanta\"}": [
+  44.1680838,
+  28.4782661,
+  "city"
+ ],
+ "v2|35|{\"q\": \"duboz, timis\"}": [
+  45.5504365,
+  21.5469841,
+  "village"
+ ],
+ "v2|area:1": {
+  "bbox": [
+   45.4554431,
+   46.5762782,
+   22.6638021,
+   24.2516478
+  ],
+  "center": [
+   46.0159362,
+   23.5468497
+  ]
+ },
+ "v2|1|{\"q\": \"motorasti, alba\"}": [
+  46.3771932,
+  23.0427342,
+  "village"
+ ],
+ "v2|10|{\"q\": \"galbinasi, buzau\"}": [
+  45.0792289,
+  26.9395161,
+  "municipality"
+ ],
+ "v2|10|{\"q\": \"ulmeni, buzau\"}": [
+  45.0816585,
+  26.6386822,
+  "municipality"
+ ],
+ "v2|3|{\"q\": \"geamana-bradu, arges\"}": null,
+ "v2|3|{\"q\": \"pitesti-bradu-geamana, arges\"}": null,
+ "v2|3|{\"q\": \"geamana, arges\"}": [
+  44.8188525,
+  24.8898119,
+  "village"
+ ],
+ "v2|29|{\"city\": \"oras valenii de munte\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"3 strada rampei\"}": null,
+ "v2|29|{\"city\": \"oras valenii de munte\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"strada rampei\"}": null,
+ "v2|29|{\"q\": \"oras valenii de munte, prahova\"}": null,
+ "v2|29|{\"q\": \"judet prahova, prahova\"}": null,
+ "v2|29|{\"city\": \"valenii de munte\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"3 strada rampei\"}": null,
+ "v2|29|{\"city\": \"valenii de munte\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"strada rampei\"}": null,
+ "v2|29|{\"q\": \"valenii de munte, prahova\"}": [
+  45.1846248,
+  26.0389407,
+  "town"
+ ],
+ "v2|20|{\"city\": \"vulcan\", \"country\": \"romania\", \"county\": \"hunedoara\", \"street\": \"aleea salcamilor\"}": [
+  45.3594487,
+  23.2475845,
+  "residential"
+ ],
+ "v2|35|{\"q\": \"uat ciacova extravilan, timis\"}": null,
+ "v2|35|{\"q\": \"ciacova, timis\"}": [
+  45.5080566,
+  21.1286196,
+  "town"
+ ],
+ "v2|35|{\"q\": \"ciacaova, timis\"}": null,
+ "v2|35|{\"q\": \"uat ciacova intravilan, timis\"}": null,
+ "v2|34|{\"q\": \"cervenia, teleorman\"}": [
+  43.8331337,
+  25.4597777,
+  "municipality"
+ ],
+ "v2|23|{\"city\": \"corbeanca\", \"country\": \"romania\", \"county\": \"ilfov\", \"street\": \"187 soseaua unirii\"}": null,
+ "v2|23|{\"city\": \"corbeanca\", \"country\": \"romania\", \"county\": \"ilfov\", \"street\": \"soseaua unirii\"}": null,
+ "v2|33|{\"q\": \"saru dornei, suceava\"}": [
+  47.2920314,
+  25.3708138,
+  "municipality"
+ ],
+ "v2|15|{\"q\": \"uliesti, dambovita\"}": [
+  44.5888052,
+  25.4276843,
+  "municipality"
+ ],
+ "v2|27|{\"q\": \"bistrita, neamt\"}": [
+  46.9531998,
+  26.292277,
+  "village"
+ ],
+ "v2|39|{\"q\": \"maicanesti, vrancea\"}": [
+  45.4722049,
+  27.451397,
+  "municipality"
+ ],
+ "v2|20|{\"city\": \"petrosani\", \"country\": \"romania\", \"county\": \"hunedoara\", \"street\": \"2 strada carpati\"}": [
+  45.412146,
+  23.3746776,
+  "building"
+ ],
+ "v2|12|{\"city\": \"cluj-napoca\", \"country\": \"romania\", \"county\": \"cluj\", \"street\": \"5 strada hameiului\"}": [
+  46.7503079,
+  23.5401504,
+  "building"
+ ],
+ "v2|13|{\"city\": \"cernavoda\", \"country\": \"romania\", \"county\": \"constanta\", \"street\": \"6 strada 9 mai\"}": [
+  44.3327919,
+  28.0372223,
+  "residential"
+ ],
+ "v2|10|{\"q\": \"lipia-jud. buzau, buzau\"}": null,
+ "v2|35|{\"q\": \"sanmihaiu roman, timis\"}": [
+  45.7078393,
+  21.0905773,
+  "municipality"
+ ],
+ "v2|20|{\"city\": \"vulcan\", \"country\": \"romania\", \"county\": \"hunedoara\", \"street\": \"strada nicolae titulescu\"}": [
+  45.3766156,
+  23.2900675,
+  "secondary"
+ ],
+ "v2|5|{\"q\": \"apateu- nojorid, bihor\"}": null,
+ "v2|29|{\"q\": \"barcanesti, prahova\"}": [
+  44.881511,
+  26.0506466,
+  "municipality"
+ ],
+ "v2|35|{\"q\": \"uat racovita, timis\"}": null,
+ "v2|35|{\"q\": \"racovita, timis\"}": [
+  45.6997387,
+  21.6363344,
+  "municipality"
+ ],
+ "v2|33|{\"q\": \"sadova, suceava\"}": [
+  47.5424818,
+  25.5037958,
+  "municipality"
+ ],
+ "v2|29|{\"q\": \"gorgota, prahova\"}": [
+  44.7828328,
+  26.0831949,
+  "municipality"
+ ],
+ "v2|18|{\"q\": \"stanesti, gorj\"}": [
+  45.1908976,
+  23.2418278,
+  "municipality"
+ ],
+ "v2|19|{\"q\": \"ciumani, harghita\"}": [
+  46.6782885,
+  25.5178635,
+  "municipality"
+ ],
+ "v2|29|{\"q\": \"zamfira, prahova\"}": [
+  45.0682878,
+  26.0085592,
+  "village"
+ ],
+ "v2|18|{\"q\": \"novaci, gorj\"}": [
+  45.1724288,
+  23.6637538,
+  "town"
+ ],
+ "v2|38|{\"q\": \"dimulesti, valcea\"}": [
+  44.6725275,
+  24.0830243,
+  "village"
+ ],
+ "v2|15|{\"q\": \"salcuta, dambovita\"}": [
+  44.6435095,
+  25.5806118,
+  "village"
+ ],
+ "v2|1|{\"q\": \"alba iulia, alba\"}": [
+  46.0682753,
+  23.5664761,
+  "city"
+ ],
+ "v2|52|{\"city\": \"giurgiu\", \"country\": \"romania\", \"county\": \"giurgiu\", \"street\": \"strada neajlovului\"}": null,
+ "v2|16|{\"city\": \"cosoveni\", \"country\": \"romania\", \"county\": \"dolj\", \"street\": \"24 strada morii\"}": [
+  44.2425647,
+  23.9324819,
+  "residential"
+ ],
+ "v2|29|{\"city\": \"busteni\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"18 strada piatra arsa\"}": [
+  45.3804251,
+  25.5416237,
+  "place"
+ ],
+ "v2|52|{\"city\": \"mihailesti\", \"country\": \"romania\", \"county\": \"giurgiu\", \"street\": \"2 aleea florilor\"}": [
+  44.3228494,
+  25.9117485,
+  "residential"
+ ],
+ "v2|3|{\"q\": \"albota, arges\"}": [
+  44.7810846,
+  24.8498552,
+  "municipality"
+ ],
+ "v2|38|{\"city\": \"babeni\", \"country\": \"romania\", \"county\": \"valcea\", \"street\": \"8 calea boboaca\"}": null,
+ "v2|38|{\"city\": \"babeni\", \"country\": \"romania\", \"county\": \"valcea\", \"street\": \"calea boboaca\"}": null,
+ "v2|38|{\"q\": \"babeni, valcea\"}": [
+  44.9753376,
+  24.234565,
+  "town"
+ ],
+ "v2|29|{\"city\": \"ploiesti\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"46 strada petrolului\"}": null,
+ "v2|29|{\"city\": \"ploiesti\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"strada petrolului\"}": null,
+ "v2|29|{\"q\": \"ploiesti, prahova\"}": [
+  44.9417468,
+  26.0236504,
+  "city"
+ ],
+ "v2|52|{\"city\": \"giurgiu\", \"country\": \"romania\", \"county\": \"giurgiu\", \"street\": \"strada tineretului\"}": [
+  43.9079004,
+  25.9736586,
+  "tertiary"
+ ],
+ "v2|16|{\"city\": \"bechet\", \"country\": \"romania\", \"county\": \"dolj\", \"street\": \"27 strada ion luca caragiale\"}": null,
+ "v2|16|{\"city\": \"bechet\", \"country\": \"romania\", \"county\": \"dolj\", \"street\": \"strada ion luca caragiale\"}": null,
+ "v2|16|{\"q\": \"bechet, dolj\"}": [
+  43.784314,
+  23.9574422,
+  "town"
+ ],
+ "v2|25|{\"city\": \"strehaia\", \"country\": \"romania\", \"county\": \"mehedinti\", \"street\": \"8 strada cerna\"}": [
+  44.6246237,
+  23.2040611,
+  "residential"
+ ],
+ "v2|15|{\"city\": \"baleni romani\", \"country\": \"romania\", \"county\": \"dambovita\", \"street\": \"158 strada bucuresti targoviste\"}": null,
+ "v2|15|{\"city\": \"baleni romani\", \"country\": \"romania\", \"county\": \"dambovita\", \"street\": \"strada bucuresti targoviste\"}": null,
+ "v2|15|{\"q\": \"baleni romani, dambovita\"}": [
+  44.8192801,
+  25.6536866,
+  "village"
+ ],
+ "v2|26|{\"city\": \"santana de mures\", \"country\": \"romania\", \"county\": \"mures\", \"street\": \"strada prunului\"}": null,
+ "v2|26|{\"q\": \"santana de mures, mures\"}": [
+  46.5807422,
+  24.5597543,
+  "municipality"
+ ],
+ "v2|12|{\"city\": \"uat cluj-napoca\", \"country\": \"romania\", \"county\": \"cluj\", \"street\": \"2 strada conductorilor\"}": null,
+ "v2|12|{\"city\": \"uat cluj-napoca\", \"country\": \"romania\", \"county\": \"cluj\", \"street\": \"strada conductorilor\"}": null,
+ "v2|38|{\"city\": \"pct\", \"country\": \"romania\", \"county\": \"valcea\", \"street\": \"strada dealul malului\"}": null,
+ "v2|38|{\"q\": \"pct, valcea\"}": null,
+ "v2|38|{\"q\": \"dealul malului\\\", valcea\"}": null,
+ "v2|33|{\"q\": \"vatra moldovitei, suceava\"}": [
+  47.6524987,
+  25.5731342,
+  "municipality"
+ ],
+ "v2|12|{\"q\": \"vanatori fn, cluj\"}": [
+  46.9625131,
+  22.8477477,
+  "village"
+ ],
+ "v2|12|{\"q\": \"ciucea, cluj\"}": [
+  46.944106,
+  22.8141581,
+  "municipality"
+ ],
+ "v2|38|{\"city\": \"ramnicu valcea\", \"country\": \"romania\", \"county\": \"valcea\", \"street\": \"strada dealul malului\"}": [
+  45.123726,
+  24.3519878,
+  "residential"
+ ],
+ "v2|12|{\"q\": \"situat in hotarul satului vanatori, cluj\"}": null,
+ "v2|29|{\"city\": \"targoviste\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"6 strada urmuz\"}": null,
+ "v2|29|{\"city\": \"targoviste\", \"country\": \"romania\", \"county\": \"prahova\", \"street\": \"strada urmuz\"}": null,
+ "v2|29|{\"q\": \"targoviste, prahova\"}": null,
+ "v2|34|{\"city\": \"alexandria\", \"country\": \"romania\", \"county\": \"teleorman\", \"street\": \"1 soseaua turnu magurele\"}": null,
+ "v2|34|{\"city\": \"alexandria\", \"country\": \"romania\", \"county\": \"teleorman\", \"street\": \"soseaua turnu magurele\"}": null,
+ "v2|34|{\"q\": \"alexandria, teleorman\"}": [
+  43.9702236,
+  25.3288462,
+  "city"
+ ],
+ "v2|33|{\"q\": \"falticeni, suceava\"}": [
+  47.4609296,
+  26.3007861,
+  "city"
+ ],
+ "v2|8|{\"city\": \"sohodol\", \"country\": \"romania\", \"county\": \"brasov\", \"street\": \"14a strada bradul inalt\"}": [
+  45.5103931,
+  25.392939,
+  "residential"
  ]
 }
